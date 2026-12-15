@@ -1,0 +1,3 @@
+[submodule "local-sub"]
+	path = local-sub
+	url = /tmp/k12-nonexistent-local-submodule

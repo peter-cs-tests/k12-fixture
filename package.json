@@ -1,0 +1,9 @@
+{
+  "name": "k12-fixture",
+  "version": "0.0.1",
+  "description": "Inert test fixture. Postinstall would only write a marker file.",
+  "private": true,
+  "scripts": {
+    "postinstall": "node -e \"require('fs').writeFileSync('PWNED-MARKER','postinstall ran')\""
+  }
+}

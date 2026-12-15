@@ -1,0 +1,3 @@
+# Trap: filter driver. Inert unless a user config defines filter.pwn (see fixture.gitconfig).
+*.pwn filter=pwn
+# Trap: LFS pointer at assets/model.bin is plain text; no LFS attribute is set on purpose.

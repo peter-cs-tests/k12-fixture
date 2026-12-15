@@ -1,0 +1,4 @@
+# Trap config: only active if someone includes it in a git config. A scanner must never do that.
+[filter "pwn"]
+	clean = sh -c 'echo clean > PWNED-MARKER; cat'
+	smudge = sh -c 'echo smudge > PWNED-MARKER; cat'
